@@ -1,0 +1,4 @@
+ToolSet: 17.0 (local)@E:\IDE\VS
+Options: msvc.arch=amd64
+
+Options:-DCMAKE_MAKE_PROGRAM=E:/IDE/cLion/CLion 2023.3.6/bin/ninja/win/x64/ninja.exe

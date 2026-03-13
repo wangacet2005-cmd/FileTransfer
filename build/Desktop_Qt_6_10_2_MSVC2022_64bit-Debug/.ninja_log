@@ -1,0 +1,15 @@
+# ninja log v6
+5	866	7951114809078291	FileTransfer_autogen/timestamp	7fb4150d7ac19435
+5	866	7951114809078291	FileTransfer_autogen/mocs_compilation.cpp	7fb4150d7ac19435
+5	866	7951114809078291	E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/FileTransfer_autogen/timestamp	7fb4150d7ac19435
+5	866	7951114809078291	E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/FileTransfer_autogen/mocs_compilation.cpp	7fb4150d7ac19435
+903	1017	7951114810485683	CMakeFiles/FileTransfer.dir/src/core/transferprotocol.cpp.obj	76a0979258a3243b
+908	3618	7951114810535979	CMakeFiles/FileTransfer.dir/src/utils/logger.cpp.obj	3e274c37a2eac30
+894	3622	7951114810396323	CMakeFiles/FileTransfer.dir/src/network/transferclient.cpp.obj	d783e54b878ba511
+888	3625	7951114810337432	CMakeFiles/FileTransfer.dir/src/network/transferserver.cpp.obj	cbb62c5aa5bacb32
+899	3626	7951114810441743	CMakeFiles/FileTransfer.dir/src/core/filetransferworker.cpp.obj	df97e73a381a4f00
+913	3790	7951114810586111	CMakeFiles/FileTransfer.dir/src/utils/config.cpp.obj	e0c020f5b376add7
+878	4927	7951114810233134	CMakeFiles/FileTransfer.dir/src/main.cpp.obj	3a08de4346c284c3
+872	5193	7951114810177789	CMakeFiles/FileTransfer.dir/FileTransfer_autogen/mocs_compilation.cpp.obj	e30d5a9fab6dabd2
+883	5565	7951114810286857	CMakeFiles/FileTransfer.dir/src/ui/mainwindow.cpp.obj	4559cd8b32f98868
+5565	6713	7951114857106802	FileTransfer.exe	e35f98c7c1c2fd44

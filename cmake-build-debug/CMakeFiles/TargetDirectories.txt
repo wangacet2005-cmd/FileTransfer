@@ -1,0 +1,5 @@
+E:/study_code/FileTransfer/cmake-build-debug/CMakeFiles/FileTransfer.dir
+E:/study_code/FileTransfer/cmake-build-debug/CMakeFiles/edit_cache.dir
+E:/study_code/FileTransfer/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+E:/study_code/FileTransfer/cmake-build-debug/CMakeFiles/FileTransfer_autogen_timestamp_deps.dir
+E:/study_code/FileTransfer/cmake-build-debug/CMakeFiles/FileTransfer_autogen.dir

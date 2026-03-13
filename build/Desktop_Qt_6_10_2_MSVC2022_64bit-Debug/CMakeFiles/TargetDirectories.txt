@@ -1,0 +1,5 @@
+E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/CMakeFiles/FileTransfer.dir
+E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/CMakeFiles/edit_cache.dir
+E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/CMakeFiles/rebuild_cache.dir
+E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/CMakeFiles/FileTransfer_autogen_timestamp_deps.dir
+E:/study_code/FileTransfer/build/Desktop_Qt_6_10_2_MSVC2022_64bit-Debug/CMakeFiles/FileTransfer_autogen.dir

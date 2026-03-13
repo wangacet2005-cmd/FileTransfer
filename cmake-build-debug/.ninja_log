@@ -1,0 +1,19 @@
+# ninja log v5
+24	655	7951106573716877	FileTransfer_autogen/timestamp	7ddfcca9afb9b023
+24	655	7951106573716877	FileTransfer_autogen/mocs_compilation.cpp	7ddfcca9afb9b023
+664	3880	7951100527705660	CMakeFiles/FileTransfer.dir/src/ui/mainwindow.cpp.obj	52b09473351e1212
+24	655	7951106573716877	E:/study_code/FileTransfer/cmake-build-debug/FileTransfer_autogen/timestamp	7ddfcca9afb9b023
+24	655	7951106573716877	E:/study_code/FileTransfer/cmake-build-debug/FileTransfer_autogen/mocs_compilation.cpp	7ddfcca9afb9b023
+661	2643	7951106594235813	CMakeFiles/FileTransfer.dir/src/network/transferserver.cpp.obj	2ca59de752d46329
+674	2532	7951106593103506	CMakeFiles/FileTransfer.dir/src/utils/config.cpp.obj	fde25250935e3fc8
+658	2579	7951106593580399	CMakeFiles/FileTransfer.dir/src/network/transferclient.cpp.obj	a0d40801489ee84
+666	2661	7951106594427363	CMakeFiles/FileTransfer.dir/src/utils/logger.cpp.obj	87019747ac869829
+663	2591	7951106593705304	CMakeFiles/FileTransfer.dir/src/core/filetransferworker.cpp.obj	f0bb94e247b45693
+669	758	7951106575378644	CMakeFiles/FileTransfer.dir/src/core/transferprotocol.cpp.obj	a2bcb1c15200a56a
+649	3413	7951100523039882	CMakeFiles/FileTransfer.dir/src/main.cpp.obj	d1a17e15508a8044
+655	3682	7951106604628051	CMakeFiles/FileTransfer.dir/FileTransfer_autogen/mocs_compilation.cpp.obj	6af3cb48d6e3e390
+9	504	7951113377467459	FileTransfer_autogen/timestamp	7ddfcca9afb9b023
+9	504	7951113377467459	FileTransfer_autogen/mocs_compilation.cpp	7ddfcca9afb9b023
+9	504	7951113377467459	E:/study_code/FileTransfer/cmake-build-debug/FileTransfer_autogen/timestamp	7ddfcca9afb9b023
+9	504	7951113377467459	E:/study_code/FileTransfer/cmake-build-debug/FileTransfer_autogen/mocs_compilation.cpp	7ddfcca9afb9b023
+523	615	7951113379195850	CMakeFiles/FileTransfer.dir/src/core/transferprotocol.cpp.obj	1d120edaf2823eec
